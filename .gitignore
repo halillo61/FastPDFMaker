@@ -1,0 +1,10 @@
+__pycache__/
+build/
+dist/
+*.spec
+venv/
+*.pyc
+.vscode/
+lo_profile*/
+pdfmaker_session*/
+eskiler/
